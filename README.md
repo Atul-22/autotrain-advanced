@@ -5,6 +5,7 @@ colorFrom: blue
 colorTo: green
 sdk: docker
 pinned: false
+short_description: Create powerful AI models without code
 hf_oauth: true
 hf_oauth_expiration_minutes: 36000
 hf_oauth_scopes:
